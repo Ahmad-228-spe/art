@@ -1,0 +1,35 @@
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #0dcaf0);
+  color: white;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-weight: bold;
+}
+
+.card {
+  transition: 0.3s;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+#tipBox {
+  font-size: 18px;
+  font-weight: bold;
+  color: #198754;
+}
